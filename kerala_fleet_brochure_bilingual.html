@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kerala Fleet — Bilingual Investor Brochure 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #C8922A;
+    --gold-light: #E8B84B;
+    --gold-pale: #FDF3E0;
+    --navy: #0D1B2A;
+    --navy-mid: #1A2E44;
+    --navy-soft: #243B55;
+    --emerald: #1A6B3A;
+    --emerald-light: #27A85A;
+    --emerald-soft: #EAF5EE;
+    --saffron: #C8460A;
+    --saffron-pale: #FEF0E8;
+    --white: #FFFFFF;
+    --cream: #FDFAF4;
+    --ink: #1C1A14;
+    --slate: #7A8898;
+    --divider: rgba(200,146,42,0.25);
+  }
+
+  html { font-size: 16px; }
+
+  body {
+    font-family: 'Inter', 'Noto Sans Malayalam', sans-serif;
+    background: #E8E0D0;
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .brochure {
+    max-width: 920px;
+    margin: 0 auto;
+    background: var(--white);
+    box-shadow: 0 0 100px rgba(0,0,0,0.22);
+  }
+
+  /* ─── LANGUAGE RIBBON ─── */
+  .lang-ribbon {
+    display: flex;
+    background: var(--navy);
+    border-bottom: 3px solid var(--gold);
+  }
+
+  .lang-ribbon-item {
+    flex: 1;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 0.65rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: 'Space Mono', monospace;
+  }
+
+  .lang-ribbon-item.en { color: var(--gold-light); border-right: 1px solid rgba(255,255,255,0.1); }
+  .lang-ribbon-item.ml { color: rgba(255,255,255,0.6); font-family: 'Noto Sans Malayalam', sans-serif; letter-spacing: 0.05em; font-size: 0.8rem; }
+
+  /* ─── COVER ─── */
+  .cover {
+    background: linear-gradient(150deg, var(--navy) 0%, var(--navy-soft) 45%, #0E2A1A 100%);
+    color: var(--white);
+    padding: 72px 64px 64px;
+    position: relative;
+    overflow: hidden;
+    min-height: 560px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -120px; right: -120px;
+    width: 520px; height: 520px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(200,146,42,0.16) 0%, rgba(26,107,58,0.08) 50%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--emerald-light), var(--gold), var(--saffron), var(--gold), var(--emerald-light));
+  }
+
+  .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .logo-block .logo-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.1rem;
+    font-weight: 900;
+    color: var(--white);
+    letter-spacing: -0.01em;
+  }
+
+  .logo-block .logo-en {
+    font-size: 0.68rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-top: 4px;
+  }
+
+  .logo-block .logo-ml {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.5);
+    margin-top: 2px;
+    font-family: 'Noto Sans Malayalam', sans-serif;
+  }
+
+  .cover-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+  }
+
+  .badge {
+    background: var(--gold);
+    color: var(--navy);
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 7px 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: 2px;
+  }
+
+  .badge-ml {
+    background: transparent;
+    border: 1px solid rgba(200,146,42,0.4);
+    color: var(--gold-light);
+    font-family: 'Noto Sans Malayalam', sans-serif;
+    font-size: 0.75rem;
+    padding: 5px 12px;
+    border-radius: 2px;
+  }
+
+  .cover-main { padding: 52px 0 22px; }
+
+  .bilingual-eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .eyebrow-en {
+    font-size: 0.68rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .eyebrow-ml {
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.5);
+    display: block;
+    font-family: 'Noto Sans Malayalam', sans-serif;
+  }
+
+  .cover-headline-en {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+
+  .cover-headline-en em { color: var(--gold-light); font-style: normal; }
+
+  .cover-headline-ml {
+    font-family: 'Noto Sans Malayalam', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.5;
+    margin-bottom: 24px;
+  }
+
+  .cover-headline-ml em { color: rgba(232,184,75,0.75); font-style: normal; }
+
+  .cover-sub-wrap { max-width: 500px; }
+
+  .cover-sub-en {
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.7;
+    margin-bottom: 8px;
+  }
+
+  .cover-sub-ml {
+    font-family: 'Noto Sans Malayalam', sans-serif;
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.48);
+    line-height: 1.9;
+  }
+
+  .cover-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 48px;
+    border-top: 1px solid rgba(200,146,42,0.3);
+    padding-top: 28px;
+    gap: 2px;
+  }
+
+  .stat-item { padding: 0 18px 0 0; }
+  .stat-item:not(:last-child) { border-right: 1px solid rgba(255,255,255,0.1); }
+
+  .stat-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--gold-light);
+    line-height: 1;
+  }
+
+  .stat-en {
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.45);
+    margin-top: 5px;
+  }
+
+  .stat-ml {
+    font-family: 'Noto Sans Malayalam', sans-serif;
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.3);
+    margin-top: 2px;
+  }
+
+  /* ─── SECTION SHARED ─── */
+  .section { padding: 60px 64px; }
+  .section-alt { background: var(--cream); }
+  .section-dark { background: var(--navy); color: var(--white); }
+  .section-emerald { background: var(--emerald); color: var(--white); }
+  .section-gold-pale { background: var(--gold-pale); }
+  .section-saffron-pale { background: var(--saffron-pale); }
+
+  /* bilingual label */
+  .bi-label {
+    margin-bottom: 10px;
+  }
+
+  .bi-label-en {
+    font-size: 0.62rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    display: block;
+  }
+
+  .section-dark .bi-label-en { color: var(--gold-light); }
+  .section-emerald .bi-label-en { color: rgba(255,255,255,0.55); }
+
+  .bi-label-ml {
+    font-family: 'Noto Sans Malayalam', sans-serif;
+    font-size: 0.78rem;
+    color: var(--slate);
+    display: block;
+    margin-top: 2px;
+  }
+
+  .section-dark .bi-label-ml { color: rgba(255,255,255,0.35); }
+  .section-emerald .bi-label-ml { color: rgba(255,255,255,0.4); }
+
+  .accent-line {
+    width: 48px; height: 3px;
+    background: var(--gold);
+    margin: 14px 0 22px;
+  }
+
+  .section-dark .accent-line { background: var(--gold-light); }
+  .section-emerald .accent-line { background: rgba(255,255,255,0.4); }
+
+  /* bilingual heading */
+  .bi-heading { margin-bottom: 20px; }
+
+  .bi-heading-en {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--ink);
+    display: block;
+  }
+
+  .bi-heading-en em { color: var(--gold); font-style: normal; }
+
+  .section-dark .bi-heading-en { color: var(--white); }
+  .section-dark .bi-heading-en em { color: var(--gold-light); }
+  .section-emerald .bi-heading-en { color: var(--white); }
+  .section-emerald .bi-heading-en em { color: #FFCA5A; }
+
+  .bi-heading-ml {
+    font-family: 'Noto Sans Malayalam', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--slate);
+    display: block;
+    margin-top: 6px;
+  }
+
+  .section-dark .bi-heading-ml { color: rgba(255,255,255,0.42); }
+  .section-emerald .bi-heading-ml { color: rgba(255,255,255,0.5); }
+
+  /* bilingual paragraph */
+  .bi-para { margin-bottom: 20px; }
+
+  .bi-para-en {
+    font-size: 0.95rem;
+    color: #3A4A5A;
+    line-height: 1.75;
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  .section-dark .bi-para-en { color: rgba(255,255,255,0.7); }
+  .section-emerald .bi-para-en { color: rgba(255,255,255,0.75); }
+
+  .bi-para-ml {
+    font-family: 'Noto Sans Malayalam', sans-serif;
+    font-size: 0.88rem;
+    color: var(--slate);
+    line-height: 1.9;
+    display: block;
+    border-left: 2px solid var(--divider);
+    padding-left: 12px;
+  }
+
+  .section-dark .bi-para-ml { color: rgba(255,255,255,0.4); border-left-color: rgba(200,146,42,0.2); }
+  .section-emerald .bi-para-ml { color: rgba(255,255,255,0.45); border-left-color: rgba(255,255,255,0.15); }
+
+  /* ─── STEPS ─── */
+  .steps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 28px;
+  }
+
+  .step {
+    background: var(--white);
+    border: 1px solid rgba(200,146,42,0.18);
+    border-top: 3px solid var(--gold);
+    border-radius: 3px;
+    padding: 26px;
+  }
+
+  .section-alt .step { background: var(--white); }
+
+  .step-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.58rem;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+    margin-bottom: 10px;
+  }
+
+  .step-title-en {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 3px;
+  }
+
+  .step-title-ml {
+    font-family: 'Noto Sans Malayalam', sans-serif;
+    font-size: 0.82rem;
+    color: var(--slate);
+    margin-bottom: 10px;
+    line-height: 1.4;
+  }
+
+  .step-desc-en {
+    font-size: 0.82rem;
+    color: #3A4A5A;
+    line-height: 1.65;
+    margin-bottom: 4px;
+  }
+
+  .step-desc-ml {
+    font-family: 'Noto Sans Malayalam', sans-serif;
+    font-size: 0.78rem;
+    color: var(--slate);
+    line-height: 1.8;
+  }
+
+  /* ─── PROFIT SPLIT ─── */
+  .split-visual {
+    margin: 28px 0;
+    background: rgba(0,0,0,0.18);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .split-bar { height: 20px; display: flex; }
+  .split-investor { background: var(--gold-light); flex: 61; }
+  .split-company  { background: var(--emerald-light); flex: 34; }
+  .split-agent    { background: #4FCA7A; flex: 5; }
+
+  .split-labels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 22px;
+  }
+
+  .split-item { display: flex; align-items: flex-start; gap: 10px; }
+
+  .split-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; margin-top: 4px; }
+  .dot-i { background: var(--gold-light); }
+  .dot-c { background: var(--emerald-light); }
+  .dot-a { background: #4FCA7A; }
+
+  .split-text-en { font-size: 0.82rem; color: rgba(255,255,255,0.85); font-family: 'Space Mono', monospace; font-weight: 700; display: block; }
+  .split-text-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 0.75rem; color: rgba(255,255,255,0.45); display: block; margin-top: 2px; }
+
+  /* ─── VEHICLE FACTS ─── */
+  .vehicle-fact {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 22px;
+    background: rgba(0,0,0,0.18);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .vf-item {
+    padding: 22px 16px;
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .vf-item:last-child { border-right: none; }
+  .vf-val { font-family: 'Space Mono', monospace; font-size: 1.3rem; font-weight: 700; color: var(--gold-light); }
+  .vf-en { font-size: 0.65rem; color: rgba(255,255,255,0.4); margin-top: 5px; letter-spacing: 0.1em; text-transform: uppercase; }
+  .vf-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 0.72rem; color: rgba(255,255,255,0.3); margin-top: 2px; }
+
+  /* ─── RETURNS GRID ─── */
+  .returns-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .return-card {
+    background: var(--navy-mid);
+    border: 1px solid rgba(200,146,42,0.2);
+    border-radius: 4px;
+    padding: 28px 20px;
+    text-align: center;
+  }
+
+  .return-card.featured {
+    background: var(--gold);
+    border-color: var(--gold);
+  }
+
+  .return-tier-en { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 4px; display: block; }
+  .return-card.featured .return-tier-en { color: rgba(13,27,42,0.6); }
+
+  .return-tier-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 0.72rem; color: rgba(255,255,255,0.3); margin-bottom: 10px; display: block; }
+  .return-card.featured .return-tier-ml { color: rgba(13,27,42,0.5); }
+
+  .return-amount { font-family: 'Space Mono', monospace; font-size: 1.5rem; font-weight: 700; color: var(--gold-light); margin: 8px 0; display: block; }
+  .return-card.featured .return-amount { color: var(--navy); }
+
+  .return-monthly-en { font-size: 0.82rem; color: rgba(255,255,255,0.7); display: block; }
+  .return-card.featured .return-monthly-en { color: var(--navy); }
+
+  .return-monthly-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 0.75rem; color: rgba(255,255,255,0.4); display: block; margin-top: 3px; }
+  .return-card.featured .return-monthly-ml { color: rgba(13,27,42,0.55); }
+
+  .return-yearly { font-size: 0.75rem; color: rgba(255,255,255,0.5); margin-top: 8px; display: block; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 8px; }
+  .return-card.featured .return-yearly { color: rgba(13,27,42,0.6); border-top-color: rgba(13,27,42,0.15); }
+
+  /* ─── COMPARE TABLE ─── */
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+    font-size: 0.86rem;
+  }
+
+  .compare-table th {
+    text-align: left;
+    padding: 11px 14px;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.38);
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    font-family: 'Space Mono', monospace;
+    font-weight: 400;
+  }
+
+  .compare-table td { padding: 13px 14px; border-bottom: 1px solid rgba(255,255,255,0.05); color: rgba(255,255,255,0.75); }
+  .compare-table tr:last-child td { border-bottom: none; }
+
+  .compare-table tr.hl td { background: rgba(200,146,42,0.15); color: var(--gold-light); font-weight: 600; }
+
+  .tag-best {
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 0.55rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    border-radius: 2px;
+    margin-left: 6px;
+    vertical-align: middle;
+    font-family: 'Space Mono', monospace;
+  }
+
+  .td-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 0.72rem; color: rgba(255,255,255,0.35); display: block; margin-top: 2px; }
+
+  /* ─── WITHDRAWAL ─── */
+  .policy-steps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .policy-step {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    background: rgba(255,255,255,0.05);
+    border-radius: 3px;
+    padding: 20px;
+    border-left: 3px solid var(--gold-light);
+  }
+
+  .policy-step-num { font-family: 'Space Mono', monospace; font-size: 0.72rem; font-weight: 700; color: var(--gold-light); flex-shrink: 0; margin-top: 2px; }
+
+  .ps-en { font-size: 0.88rem; font-weight: 600; color: var(--white); margin-bottom: 3px; }
+  .ps-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 0.78rem; color: rgba(255,255,255,0.45); margin-bottom: 8px; line-height: 1.5; }
+  .ps-desc-en { font-size: 0.8rem; color: rgba(255,255,255,0.6); line-height: 1.65; margin-bottom: 4px; }
+  .ps-desc-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 0.75rem; color: rgba(255,255,255,0.35); line-height: 1.8; }
+
+  /* ─── GUARANTEE STRIP ─── */
+  .guarantee-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: var(--gold-pale);
+    border-top: 1px solid rgba(200,146,42,0.2);
+    border-bottom: 1px solid rgba(200,146,42,0.2);
+  }
+
+  .guarantee-item { padding: 26px 16px; text-align: center; border-right: 1px solid rgba(200,146,42,0.15); }
+  .guarantee-item:last-child { border-right: none; }
+
+  .g-value { font-family: 'Space Mono', monospace; font-size: 1.35rem; font-weight: 700; color: var(--navy); }
+  .g-en { font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--slate); margin-top: 5px; }
+  .g-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 0.72rem; color: #A0A898; margin-top: 2px; }
+
+  /* ─── CTA ─── */
+  .cta-section {
+    background: linear-gradient(140deg, var(--navy) 0%, #0E2A1A 60%, var(--navy-soft) 100%);
+    color: var(--white);
+    padding: 64px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%,-50%);
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(200,146,42,0.1) 0%, rgba(26,107,58,0.06) 50%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .cta-en { font-family: 'Playfair Display', serif; font-size: 2.3rem; font-weight: 700; color: var(--white); margin-bottom: 8px; position: relative; }
+  .cta-en em { color: var(--gold-light); font-style: normal; }
+
+  .cta-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 1.15rem; font-weight: 500; color: rgba(255,255,255,0.5); margin-bottom: 20px; position: relative; }
+
+  .cta-desc-en { font-size: 0.95rem; color: rgba(255,255,255,0.68); max-width: 500px; margin: 0 auto 8px; position: relative; }
+  .cta-desc-ml { font-family: 'Noto Sans Malayalam', sans-serif; font-size: 0.88rem; color: rgba(255,255,255,0.4); max-width: 480px; margin: 0 auto 34px; position: relative; line-height: 1.9; }
+
+  .cta-links { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; position: relative; }
+
+  .cta-link {
+    text-decoration: none;
+    border-radius: 2px;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 13px 26px;
+  }
+
+  .cta-link.solid { background: var(--gold); color: var(--navy); }
+  .cta-link.outline { background: transparent; border: 1.5px solid rgba(200,146,42,0.45); color: var(--gold-light); }
+
+  .footer-note {
+    background: var(--navy);
+    color: rgba(255,255,255,0.3);
+    font-size: 0.66rem;
+    padding: 16px 60px;
+    line-height: 1.8;
+    text-align: center;
+  }
+
+  .footer-note-ml { font-family: 'Noto Sans Malayalam', sans-serif; color: rgba(255,255,255,0.2); margin-top: 4px; font-size: 0.72rem; line-height: 1.9; display: block; }
+
+  .divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(200,146,42,0.28), transparent); margin: 0 64px; }
+
+  /* ─── DIVIDER STRIP with bilingual label ─── */
+  .section-divider-strip {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 64px;
+    background: var(--white);
+  }
+
+  .strip-line { flex: 1; height: 1px; background: var(--divider); }
+
+  .strip-label { font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); white-space: nowrap; font-family: 'Space Mono', monospace; }
+</style>
+</head>
+<body>
+<div class="brochure">
+
+  <!-- LANGUAGE RIBBON -->
+  <div class="lang-ribbon">
+    <div class="lang-ribbon-item en">English</div>
+    <div class="lang-ribbon-item ml">മലയാളം</div>
+  </div>
+
+  <!-- COVER -->
+  <section class="cover">
+    <div class="cover-top">
+      <div class="logo-block">
+        <div class="logo-name">🚗 Kerala Fleet</div>
+        <div class="logo-en">Premium Fleet Investment Programme</div>
+        <div class="logo-ml">പ്രീമിയം ഫ്ലീറ്റ് നിക്ഷേപ പദ്ധതി</div>
+      </div>
+      <div class="cover-badge">
+        <div class="badge">2026 Investor Deck</div>
+        <div class="badge-ml">നിക്ഷേപക ബ്രോഷർ</div>
+      </div>
+    </div>
+
+    <div class="cover-main">
+      <div class="bilingual-eyebrow">
+        <span class="eyebrow-en">Where Your Money Drives Returns</span>
+        <span class="eyebrow-ml">നിങ്ങളുടെ പണം ഓടട്ടെ — ലാഭം നേടട്ടെ</span>
+      </div>
+      <div class="cover-headline-en">Asset-Backed Returns <em>Far Beyond</em><br>Any Bank Rate.</div>
+      <div class="cover-headline-ml">ഏതൊരു ബാങ്ക് നിരക്കിനേക്കാളും <em>മികച്ച വരുമാനം</em></div>
+      <div class="cover-sub-wrap">
+        <p class="cover-sub-en">Kerala Fleet is a transparent, asset-backed vehicle investment model delivering consistent monthly payouts at 20.27% annual ROI — outperforming every bank FD and RD in India today.</p>
+        <p class="cover-sub-ml">Kerala Fleet ഒരു സുതാര്യമായ, ആസ്തി-ആധാരിത വാഹന നിക്ഷേപ മോഡലാണ്. 20.27% വാർഷിക ROI-ൽ ഓരോ മാസവും ലാഭം നേരിട്ട് ബാങ്ക് അക്കൗണ്ടിലേക്ക്.</p>
+      </div>
+    </div>
+
+    <div class="cover-stats">
+      <div class="stat-item">
+        <div class="stat-num">20.27%</div>
+        <div class="stat-en">Annual ROI</div>
+        <div class="stat-ml">വാർഷിക ROI</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">₹18K</div>
+        <div class="stat-en">Monthly / Vehicle</div>
+        <div class="stat-ml">പ്രതിമാസം / വാഹനം</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">61%</div>
+        <div class="stat-en">Investor Share</div>
+        <div class="stat-ml">നിക്ഷേപക വിഹിതം</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">0%</div>
+        <div class="stat-en">Lock-In Period</div>
+        <div class="stat-ml">ലോക്ക്-ഇൻ ഇല്ല</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section-alt">
+    <div class="bi-label">
+      <span class="bi-label-en">The Opportunity · അവസരം</span>
+    </div>
+    <div class="accent-line"></div>
+    <div class="bi-heading">
+      <span class="bi-heading-en">A Smarter Way to <em>Grow Your Wealth</em></span>
+      <span class="bi-heading-ml">നിങ്ങളുടെ സമ്പദ് ചലിക്കട്ടെ</span>
+    </div>
+    <div class="bi-para">
+      <span class="bi-para-en">Kerala Fleet places your capital into income-generating vehicles operating across Kerala. Each vehicle earns a conservative 3% monthly return, and as an investor, you receive 61% of your proportional profit share — paid every single month.</span>
+      <span class="bi-para-ml">Kerala Fleet നിങ്ങളുടെ മൂലധനം കേരളത്തിൽ ഓടുന്ന വരുമാനദായക വാഹനങ്ങളിൽ നിക്ഷേപിക്കുന്നു. ഓരോ വാഹനവും 3% പ്രതിമാസ റിട്ടേൺ ഉണ്ടാക്കുന്നു — നിക്ഷേപകർക്ക് 61% ലഭ്യ ലാഭ വിഹിതം ഓരോ മാസവും ലഭിക്കും.</span>
+    </div>
+    <div class="bi-para">
+      <span class="bi-para-en">Unlike traditional fixed deposits that lock your money for years, Kerala Fleet keeps you in full control. Invest any amount. Withdraw with just 30 days notice. Earn nearly 3× what any bank can offer.</span>
+      <span class="bi-para-ml">പരമ്പരാഗത FD-കൾ പോലെ പണം ബ്ലോക്ക് ചെയ്യേണ്ടതില്ല. ഏത് തുകയും നിക്ഷേപിക്കൂ. 30 ദിവസത്തെ നോട്ടീസ് കൊടുത്ത് ഏത് സമയത്തും പിൻവലിക്കൂ. ഏതൊരു ബാങ്കിനേക്കാളും 3× കൂടുതൽ നേടൂ.</span>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">STEP 01 · ഘട്ടം 01</div>
+        <div class="step-title-en">You Invest Capital</div>
+        <div class="step-title-ml">നിക്ഷേപം ചെയ്യുക</div>
+        <div class="step-desc-en">Contribute from ₹10,000 upward — as a lump sum (FD-style) or monthly instalments (RD-style). Funds are deployed into a real, operating fleet.</div>
+        <div class="step-desc-ml">₹10,000 മുതൽ ഏത് തുകയും — ഒറ്റ തുകയായോ (FD) പ്രതിമാസ തവണകളായോ (RD). ഫണ്ട് ഒരു യഥാർത്ഥ ഫ്ലീറ്റിൽ ഉപയോഗിക്കും.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 02 · ഘട്ടം 02</div>
+        <div class="step-title-en">Fleet Earns Revenue</div>
+        <div class="step-title-ml">ഫ്ലീറ്റ് വരുമാനം നേടുന്നു</div>
+        <div class="step-desc-en">Each vehicle on ₹6.5L cost generates ₹18,000+ monthly through fleet operations — a conservative, asset-backed model with proven economics.</div>
+        <div class="step-desc-ml">₹6.5L ചെലവുള്ള ഓരോ വാഹനവും പ്രതിമാസം ₹18,000+ വരുമാനം ഉൽപ്പാദിപ്പിക്കുന്നു — ആസ്തി-ആധാരിത, സ്ഥിരതയുള്ള മോഡൽ.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 03 · ഘട്ടം 03</div>
+        <div class="step-title-en">Profits Are Split</div>
+        <div class="step-title-ml">ലാഭം വിഭജിക്കുന്നു</div>
+        <div class="step-desc-en">61% to investors, 34% to operations, 5% to your agent — every month, with complete transparency.</div>
+        <div class="step-desc-ml">61% നിക്ഷേപകർക്ക്, 34% ഓപ്പറേഷനും, 5% ഏജന്റിനും — ഓരോ മാസവും സുതാര്യമായി.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 04 · ഘട്ടം 04</div>
+        <div class="step-title-en">You Receive Payouts</div>
+        <div class="step-title-ml">ലാഭം ലഭിക്കുന്നു</div>
+        <div class="step-desc-en">Monthly profits are credited directly to your bank account with a full profit statement every time.</div>
+        <div class="step-desc-ml">പ്രതിമാസ ലാഭം നേരിട്ട് ബാങ്ക് അക്കൗണ്ടിലേക്ക്. ഓരോ പേയ്‌മെന്റിനൊപ്പവും പൂർണ്ണ സ്റ്റേറ്റ്‌മെന്റ്.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROFIT SPLIT -->
+  <section class="section section-dark">
+    <div class="bi-label">
+      <span class="bi-label-en">Profit Distribution · ലാഭ വിതരണം</span>
+    </div>
+    <div class="accent-line"></div>
+    <div class="bi-heading">
+      <span class="bi-heading-en">Complete <em>Transparency</em> in Every Rupee</span>
+      <span class="bi-heading-ml">ഓരോ രൂപയും സുതാര്യമായി</span>
+    </div>
+    <div class="bi-para">
+      <span class="bi-para-en">Per ₹6,50,000 vehicle, ₹18,000 gross monthly revenue is split as follows. Full statement with every payout — no hidden fees, no surprises.</span>
+      <span class="bi-para-ml">₹6,50,000 വാഹനത്തിൽ നിന്ന് ₹18,000 ഗ്രോസ് പ്രതിമാസ വരുമാനം ഇങ്ങനെ വിഭജിക്കുന്നു. ഒളിഞ്ഞ ഫീ ഇല്ല, അതിശയങ്ങൾ ഇല്ല.</span>
+    </div>
+
+    <div class="split-visual">
+      <div class="split-bar">
+        <div class="split-investor"></div>
+        <div class="split-company"></div>
+        <div class="split-agent"></div>
+      </div>
+      <div class="split-labels">
+        <div class="split-item">
+          <div class="split-dot dot-i"></div>
+          <div>
+            <span class="split-text-en">61% — ₹10,980/mo · Investors</span>
+            <span class="split-text-ml">നിക്ഷേപകർ</span>
+          </div>
+        </div>
+        <div class="split-item">
+          <div class="split-dot dot-c"></div>
+          <div>
+            <span class="split-text-en">34% — ₹6,120/mo · Operations</span>
+            <span class="split-text-ml">ഓപ്പറേഷൻ</span>
+          </div>
+        </div>
+        <div class="split-item">
+          <div class="split-dot dot-a"></div>
+          <div>
+            <span class="split-text-en">5% — ₹900/mo · Agent</span>
+            <span class="split-text-ml">ഏജന്റ്</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="vehicle-fact">
+      <div class="vf-item">
+        <div class="vf-val">₹6.5L</div>
+        <div class="vf-en">On-Road Cost</div>
+        <div class="vf-ml">ഓൺ-റോഡ് വില</div>
+      </div>
+      <div class="vf-item">
+        <div class="vf-val">₹18,000</div>
+        <div class="vf-en">Monthly Revenue</div>
+        <div class="vf-ml">പ്രതിമാസ വരുമാനം</div>
+      </div>
+      <div class="vf-item">
+        <div class="vf-val">3%</div>
+        <div class="vf-en">Monthly Return</div>
+        <div class="vf-ml">പ്രതിമാസ റിട്ടേൺ</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RETURNS -->
+  <section class="section">
+    <div class="bi-label">
+      <span class="bi-label-en">Investment Tiers · നിക്ഷേപ പദ്ധതികൾ</span>
+    </div>
+    <div class="accent-line"></div>
+    <div class="bi-heading">
+      <span class="bi-heading-en">Choose Your <em>Investment Level</em></span>
+      <span class="bi-heading-ml">നിങ്ങൾക്ക് ഇഷ്ടമുള്ള തലത്തിൽ നിക്ഷേപിക്കൂ</span>
+    </div>
+    <div class="bi-para">
+      <span class="bi-para-en">Whether monthly SIP-style or lump sum, Kerala Fleet consistently delivers returns that no bank can match.</span>
+      <span class="bi-para-ml">പ്രതിമാസ SIP-ശൈലിയിലോ ഒറ്റ തുകയായോ — Kerala Fleet ഏതൊരു ബാങ്കിനേക്കാളും കൂടുതൽ നൽകുന്നു.</span>
+    </div>
+
+    <div class="returns-grid">
+      <div class="return-card">
+        <span class="return-tier-en">Silver Fleet · Starter</span>
+        <span class="return-tier-ml">സ്‌റ്റാർട്ടർ</span>
+        <span class="return-amount">₹10,000<span style="font-size:0.7rem;opacity:0.5">/mo</span></span>
+        <span class="return-monthly-en">Monthly Profit: ₹1,689</span>
+        <span class="return-monthly-ml">പ്രതിമാസ ലാഭം: ₹1,689</span>
+        <span class="return-yearly">Annual Profit · വാർഷിക ലാഭം: ₹20,271</span>
+      </div>
+      <div class="return-card featured">
+        <span class="return-tier-en">Gold Fleet · Popular</span>
+        <span class="return-tier-ml">ഏറ്റവും ജനപ്രിയം</span>
+        <span class="return-amount">₹50,000<span style="font-size:0.7rem;opacity:0.6">/mo</span></span>
+        <span class="return-monthly-en">Monthly Profit: ₹8,446</span>
+        <span class="return-monthly-ml">പ്രതിമാസ ലാഭം: ₹8,446</span>
+        <span class="return-yearly">Annual Profit · വാർഷിക ലാഭം: ₹1,01,355</span>
+      </div>
+      <div class="return-card">
+        <span class="return-tier-en">Platinum Fleet · Premium</span>
+        <span class="return-tier-ml">പ്രീമിയം</span>
+        <span class="return-amount">₹1L<span style="font-size:0.7rem;opacity:0.5">/mo</span></span>
+        <span class="return-monthly-en">Monthly Profit: ₹16,892</span>
+        <span class="return-monthly-ml">പ്രതിമാസ ലാഭം: ₹16,892</span>
+        <span class="return-yearly">Annual Profit · വാർഷിക ലാഭം: ₹2,02,710</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- COMPARISON -->
+  <section class="section section-dark">
+    <div class="bi-label">
+      <span class="bi-label-en">Market Comparison · മാർക്കറ്റ് താരതമ്യം</span>
+    </div>
+    <div class="accent-line"></div>
+    <div class="bi-heading">
+      <span class="bi-heading-en">Kerala Fleet vs <em>Every Bank in India</em></span>
+      <span class="bi-heading-ml">Kerala Fleet vs ഇന്ത്യയിലെ എല്ലാ ബാങ്കുകളും</span>
+    </div>
+    <div class="bi-para">
+      <span class="bi-para-en">On ₹1,00,000 invested for one year — Kerala Fleet delivers over 2.6× the return of the best bank FD available today.</span>
+      <span class="bi-para-ml">₹1,00,000 ഒരു വർഷം നിക്ഷേപിക്കുമ്പോൾ — Kerala Fleet ഏറ്റവും മികച്ച FD-യേക്കാൾ 2.6× കൂടുതൽ നൽകുന്നു.</span>
+    </div>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Investment Option · നിക്ഷേപം</th>
+          <th>Rate p.a.</th>
+          <th>Yearly Return (₹1L)</th>
+          <th>Advantage · നേട്ടം</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="hl">
+          <td>
+            Kerala Fleet <span class="tag-best">BEST</span>
+            <span class="td-ml">ഏറ്റവും മികച്ചത്</span>
+          </td>
+          <td>20.27%</td>
+          <td>₹20,271</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Ujjivan Small Finance Bank</td>
+          <td>7.75%</td>
+          <td>₹7,750</td>
+          <td><span style="color:var(--gold-light)">+₹12,521 more</span><span class="td-ml">കൂടുതൽ</span></td>
+        </tr>
+        <tr>
+          <td>IDFC FIRST Bank</td>
+          <td>7.50%</td>
+          <td>₹7,500</td>
+          <td><span style="color:var(--gold-light)">+₹12,771 more</span><span class="td-ml">കൂടുതൽ</span></td>
+        </tr>
+        <tr>
+          <td>SBI</td>
+          <td>6.80%</td>
+          <td>₹6,800</td>
+          <td><span style="color:var(--gold-light)">+₹13,471 more</span><span class="td-ml">കൂടുതൽ</span></td>
+        </tr>
+        <tr>
+          <td>HDFC Bank</td>
+          <td>7.10%</td>
+          <td>₹7,100</td>
+          <td><span style="color:var(--gold-light)">+₹13,171 more</span><span class="td-ml">കൂടുതൽ</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- WITHDRAWAL -->
+  <section class="section section-dark" style="padding-top:0">
+    <div class="bi-label">
+      <span class="bi-label-en">Investor Rights · നിക്ഷേപക അവകാശങ്ങൾ</span>
+    </div>
+    <div class="accent-line"></div>
+    <div class="bi-heading">
+      <span class="bi-heading-en">Full Flexibility. <em>No Lock-In. No Penalty.</em></span>
+      <span class="bi-heading-ml">പൂർണ്ണ സ്വാതന്ത്ര്യം. ലോക്ക്-ഇൻ ഇല്ല. പിഴ ഇല്ല.</span>
+    </div>
+    <div class="bi-para">
+      <span class="bi-para-en">Kerala Fleet is built on investor trust. You control your capital at every moment — no lock-in periods, no exit fees, no conditions.</span>
+      <span class="bi-para-ml">Kerala Fleet നിക്ഷേപക വിശ്വാസത്തിൽ നിർമ്മിച്ചിരിക്കുന്നു. ഏത് നിമിഷവും നിങ്ങൾക്ക് നിങ്ങളുടെ മൂലധനം നിയന്ത്രിക്കാം.</span>
+    </div>
+
+    <div class="policy-steps">
+      <div class="policy-step">
+        <div class="policy-step-num">01</div>
+        <div>
+          <div class="ps-en">Decide to Withdraw Anytime</div>
+          <div class="ps-ml">ഏത് സമയത്തും തീരുമാനിക്കാം</div>
+          <div class="ps-desc-en">No lock-in. No conditions. Your exit is entirely your choice — at any point.</div>
+          <div class="ps-desc-ml">ലോക്ക്-ഇൻ ഇല്ല. നിബന്ധനകൾ ഇല്ല. ഏത് നിമിഷവും പുറത്തുപോകാം.</div>
+        </div>
+      </div>
+      <div class="policy-step">
+        <div class="policy-step-num">02</div>
+        <div>
+          <div class="ps-en">Notify Your Coordinator — 30 Days Prior</div>
+          <div class="ps-ml">കോർഡിനേറ്ററെ 30 ദിവസം മുമ്പ് അറിയിക്കൂ</div>
+          <div class="ps-desc-en">Contact your Kerala Fleet coordinator at least one calendar month before your intended withdrawal.</div>
+          <div class="ps-desc-ml">ഉദ്ദേശിക്കുന്ന തീയതിക്ക് ഒരു മാസം മുമ്പ് കോർഡിനേറ്ററെ ബന്ധപ്പെടൂ.</div>
+        </div>
+      </div>
+      <div class="policy-step">
+        <div class="policy-step-num">03</div>
+        <div>
+          <div class="ps-en">All Profits Calculated & Paid in Full</div>
+          <div class="ps-ml">എല്ലാ ലാഭവും കണക്കാക്കി നൽകും</div>
+          <div class="ps-desc-en">Every rupee earned up to your notice date is calculated transparently and paid with a detailed statement.</div>
+          <div class="ps-desc-ml">നോട്ടീസ് തീയതി വരെ ഉണ്ടാക്കിയ ഓരോ രൂപ ലാഭവും വ്യക്തമായ സ്റ്റേറ്റ്‌മെന്റോടെ നൽകും.</div>
+        </div>
+      </div>
+      <div class="policy-step">
+        <div class="policy-step-num">04</div>
+        <div>
+          <div class="ps-en">Full Capital Returned to Your Account</div>
+          <div class="ps-ml">മുഴുവൻ മൂലധനവും തിരികെ</div>
+          <div class="ps-desc-en">Your entire principal is returned to your bank account — no deductions, no delays, no questions asked.</div>
+          <div class="ps-desc-ml">നിക്ഷേപിച്ച മുഴുവൻ തുകയും ബാങ്ക് അക്കൗണ്ടിൽ — കിഴിവില്ല, കാലതാമസമില്ല.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE STRIP -->
+  <div class="guarantee-strip">
+    <div class="guarantee-item">
+      <div class="g-value">₹0</div>
+      <div class="g-en">Exit Penalty</div>
+      <div class="g-ml">എക്സിറ്റ് പിഴ</div>
+    </div>
+    <div class="guarantee-item">
+      <div class="g-value">0 Mo</div>
+      <div class="g-en">Lock-In Period</div>
+      <div class="g-ml">ലോക്ക്-ഇൻ ഇല്ല</div>
+    </div>
+    <div class="guarantee-item">
+      <div class="g-value">30 Days</div>
+      <div class="g-en">Notice Required</div>
+      <div class="g-ml">നോട്ടീസ് മാത്രം</div>
+    </div>
+    <div class="guarantee-item">
+      <div class="g-value">100%</div>
+      <div class="g-en">Capital Returned</div>
+      <div class="g-ml">മൂലധനം തിരികെ</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-en">Ready to Let Your <em>Money Drive?</em></div>
+    <div class="cta-ml">ഇന്ന് തന്നെ തുടങ്ങൂ!</div>
+    <p class="cta-desc-en">Join Kerala Fleet's growing investor network earning consistent monthly payouts at 20.27% annual ROI — backed by real vehicles, real operations, full transparency.</p>
+    <p class="cta-desc-ml">Kerala Fleet-ന്റെ വളരുന്ന നിക്ഷേപക ശൃംഖലയിൽ ചേരൂ. 20.27% ROI, പ്രതിമാസ ലാഭം, പൂർണ്ണ സുതാര്യത — ഒരു യഥാർത്ഥ ഫ്ലീറ്റ് ഓപ്പറേഷൻ.</p>
+    <div class="cta-links">
+      <a class="cta-link solid" href="https://vyshakhdayanandan.github.io/" target="_blank">FD Calculator · കാൽക്കുലേറ്റർ →</a>
+      <a class="cta-link outline" href="https://vyshakh1122.github.io/kf_rd_planner/" target="_blank">RD Planner · പ്ലാനർ →</a>
+    </div>
+  </section>
+
+  <div class="footer-note">
+    ✦ Returns based on conservative 3% monthly vehicle return model (₹18,000/car/month on ₹6,50,000 vehicle). Investor receives 61% of proportional share. Projections are illustrative. Withdrawal subject to 1-month advance notice to designated coordinator. Kerala Fleet 2026.
+    <span class="footer-note-ml">✦ ₹6,50,000 വാഹനത്തിൽ 3% മാസ റിട്ടേൺ (₹18,000/മാസം) ആധാരമാക്കിയ കൺസർവേറ്റീവ് മോഡൽ. നിക്ഷേപകർ 61% ലഭ്യ ലാഭ വിഹിതം. പ്രൊജക്ഷനുകൾ ദൃഷ്ടാന്തത്തിനായി. Kerala Fleet 2026.</span>
+  </div>
+</div>
+</body>
+</html>
